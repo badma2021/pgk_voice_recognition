@@ -32,7 +32,7 @@ services:
     environment:
       SPRING_DATASOURCE_URL_DB: jdbc:postgresql://postgres_db:5432/wereL
       SPRING_DATASOURCE_USERNAME_DB: root
-      SPRING_DATASOURCE_PASSWORD_DB: root
+      SPRING_DATASOURCE_PASSWORD_DB: root2014
     depends_on:
       - postgres_db
       - redis
