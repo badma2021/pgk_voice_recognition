@@ -4,7 +4,7 @@ spring:
   datasource:
     driver-class-name: org.postgresql.Driver
     url: jdbc:postgresql://postgres_db:5432/wereL
-    username: root
+    username: werel_app
     password: root2014
   jackson:
     deserialization.accept-single-value-as-array: true

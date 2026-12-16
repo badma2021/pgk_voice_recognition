@@ -7,7 +7,7 @@ services:
       - "5431:5432"
     environment:
       POSTGRES_DB: "wereL"
-      POSTGRES_USER: "root"
+      POSTGRES_USER: "werel_app"
       POSTGRES_PASSWORD: "root2014"
     volumes:
 #      - var/lib/postgres/data:/var/lib/pg_data
@@ -31,7 +31,7 @@ services:
       - "8888:8888"
     environment:
       SPRING_DATASOURCE_URL_DB: jdbc:postgresql://postgres_db:5432/wereL
-      SPRING_DATASOURCE_USERNAME_DB: root
+      SPRING_DATASOURCE_USERNAME_DB: werel_app
       SPRING_DATASOURCE_PASSWORD_DB: root2014
     depends_on:
       - postgres_db
