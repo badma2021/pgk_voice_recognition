@@ -8,7 +8,7 @@ services:
     environment:
       POSTGRES_DB: "wereL"
       POSTGRES_USER: "root"
-      POSTGRES_PASSWORD: "root"
+      POSTGRES_PASSWORD: "root2014"
     volumes:
 #      - var/lib/postgres/data:/var/lib/pg_data
       - postgres_data:/var/lib/postgresql/data
